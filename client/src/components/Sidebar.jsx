@@ -116,7 +116,7 @@ export default function Sidebar() {
   } else if (!currentUser) {
     primaryItems = guestNavItems;
     secondaryItems = [];
-    primaryTitle = 'Technova Symposium';
+    primaryTitle = 'Festnovex Symposium';
     secondaryTitle = '';
   }
 
@@ -214,10 +214,10 @@ export default function Sidebar() {
             Decode <span className="text-[#D60303]">•</span> Debug <span className="text-[#D60303]">•</span> Discover
           </p>
           <p className="text-[10px] font-black text-[#A30B1A] dark:text-[#ef4444] tracking-widest mt-0.5 uppercase font-mono">
-            TECHNOVA 2026
+            FESTNOVEX 2026
           </p>
           <p className="text-[9px] font-mono text-zinc-400/80 dark:text-zinc-600/80 mt-1 select-none font-medium">
-            The system is built for TechNova
+            The system is built for Festnovex
           </p>
         </div>
       </div>

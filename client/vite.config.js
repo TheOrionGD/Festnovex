@@ -12,7 +12,7 @@ export default defineConfig({
     port: 5173,
     proxy: {
       '/api': {
-        target: process.env.VITE_BACKEND_URL || 'https://festronix2k26-technova.onrender.com',
+        target: process.env.VITE_BACKEND_URL || 'https://festnovex2k26-festnovex.onrender.com',
         changeOrigin: true
       }
     }

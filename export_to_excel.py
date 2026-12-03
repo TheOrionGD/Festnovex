@@ -209,8 +209,8 @@ def build_excel():
             ws.column_dimensions[col_letter].width = width
 
     # Save outputs
-    output_filename_1 = "Festronix_TechNova_2026_Questions_Bank.xlsx"
-    output_filename_2 = "Technova_Questions_Bank.xlsx"
+    output_filename_1 = "Festnovex_Festnovex_2026_Questions_Bank.xlsx"
+    output_filename_2 = "Festnovex_Questions_Bank.xlsx"
     wb.save(output_filename_1)
     wb.save(output_filename_2)
     print(f"Successfully generated Excel files: {output_filename_1} and {output_filename_2}")

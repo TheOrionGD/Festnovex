@@ -24,7 +24,7 @@ export default function ProgressGauge({ percentage = 60 }) {
           cx="45"
           cy="45"
           r={radius}
-          stroke="url(#technova-gauge-gradient)"
+          stroke="url(#festnovex-gauge-gradient)"
           strokeWidth={strokeWidth}
           strokeDasharray={circumference}
           strokeDashoffset={strokeDashoffset}
@@ -33,7 +33,7 @@ export default function ProgressGauge({ percentage = 60 }) {
           className="transition-all duration-1000 ease-out"
         />
         <defs>
-          <linearGradient id="technova-gauge-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+          <linearGradient id="festnovex-gauge-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
             <stop offset="0%" stopColor="#D60303" />
             <stop offset="50%" stopColor="#C23D31" />
             <stop offset="100%" stopColor="#A30B1A" />

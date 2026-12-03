@@ -1,4 +1,4 @@
-# FESTRONIX TECHNOVA 2026 — Official Event Rubrics & Evaluation Framework
+# FESTNOVEX FESTNOVEX 2026 — Official Event Rubrics & Evaluation Framework
 
 > **Department of Computer Science & Engineering | K. Ramakrishnan College of Technology (KRCT)**  
 > **Theme:** Code the Ideas • Build the Tomorrow | **Tagline:** Decode, Debug & Discover  
@@ -10,18 +10,18 @@
 
 ## 1. Executive Scoring, Progression & Participation Architecture
 
-Festronix TechNova 2026 operates on a **Universal Participation with Graded Cohort Separation** model. Every registered participant can experience and participate in all three rounds, ensuring maximal learning, inclusion, and engagement. Official scoring, prize qualification, and podium rankings are strictly governed by **server-authoritative graded cohorts** computed sequentially from official leaderboards.
+Festnovex Festnovex 2026 operates on a **Universal Participation with Graded Cohort Separation** model. Every registered participant can experience and participate in all three rounds, ensuring maximal learning, inclusion, and engagement. Official scoring, prize qualification, and podium rankings are strictly governed by **server-authoritative graded cohorts** computed sequentially from official leaderboards.
 
 | Round | Stage Name | Focus Area | Questions / Tasks | Round Weightage | Official Graded Cohort Rule | Non-Graded Participation |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: |
 | **Round 1** | **TECH QUIZ (Decode)** | Core Computer Science Fundamentals | 20 MCQs | **20 Marks** (20%) | **100% of Registered Participants** | N/A (Universal Graded Entry) |
 | **Round 2** | **DEBUG IT (Debug)** | Code Bug Hunting & Physical IDE Execution | 3 Problems (+1 Bonus) | **30 Marks** (30%) | **Top 80%** from Round 1 Official Leaderboard | Open to all participants as non-graded practice |
 | **Round 3** | **TECH HUNT (Discover)** | Multi-Station Technical Clue & Riddle Solving | 5 Stations | **50 Marks** (50%) | **Top 50%** from Round 2 Official Leaderboard | Open to all participants as non-graded exploration |
-| **TOTAL** | **TECHNOVA CHAMPIONSHIP** | **Overall Technical & Algorithmic Excellence** | **28 Tasks** | **100 Marks** (100%) | **Top 3 Official Qualifiers** Declared Winners | Full learning experience for all attendees |
+| **TOTAL** | **FESTNOVEX CHAMPIONSHIP** | **Overall Technical & Algorithmic Excellence** | **28 Tasks** | **100 Marks** (100%) | **Top 3 Official Qualifiers** Declared Winners | Full learning experience for all attendees |
 
 ```
 ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
-│                    TECHNOVA 2026 TOURNAMENT DUAL PIPELINE ARCHITECTURE                         │
+│                    FESTNOVEX 2026 TOURNAMENT DUAL PIPELINE ARCHITECTURE                         │
 └────────────────────────────────────────────────────────────────────────────────────────────────┘
   Round 1: Tech Quiz (All Registered Participants)
   ├── Participation: 100% (Universal access)
@@ -68,7 +68,7 @@ Festronix TechNova 2026 operates on a **Universal Participation with Graded Coho
 Assess breadth, speed, and analytical depth across core computer science and engineering disciplines through a server-randomized, time-restricted examination with instant answer synchronization.
 
 ### Configuration & Constraints
-* **Question Bank Source:** 100 Curated MCQs across 10 Domains (from `Festronix_TechNova_2026_Questions_Bank.xlsx`).
+* **Question Bank Source:** 100 Curated MCQs across 10 Domains (from `Festnovex_Festnovex_2026_Questions_Bank.xlsx`).
 * **Delivered Count:** 20 Random Questions per candidate via Fisher-Yates shuffle.
 * **Duration:** **20 Minutes** (Strict countdown timer with automated submission upon expiry).
 * **Environment Integrity:** Fullscreen enforced; **0 Browser Extensions Policy** enforced on login.
@@ -187,7 +187,7 @@ Test rapid lateral thinking, algorithmic riddles, cryptography, systems hardware
 
 ## 6. Leaderboard Ranking & Qualification Filtering Engine
 
-The TechNova platform uses an automated dual-tier qualification and ranking engine (`computeLeaderboardData()`) that filters, sorts, and determines cohort eligibility after every round.
+The Festnovex platform uses an automated dual-tier qualification and ranking engine (`computeLeaderboardData()`) that filters, sorts, and determines cohort eligibility after every round.
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
@@ -232,7 +232,7 @@ The TechNova platform uses an automated dual-tier qualification and ranking engi
 * **Sort Key 4 (Tie-Breaker 3):** `r3SubmittedAt` **ASC** (Earliest completion timestamp of Station 5).
 * **Sort Key 5 (Tie-Breaker 4):** Faster Round 1 test completion speed.
 * **Podium Classification:**
-  * **Rank 1:** 🥇 **TechNova 2026 Champion**
+  * **Rank 1:** 🥇 **Festnovex 2026 Champion**
   * **Rank 2:** 🥈 **First Runner-Up**
   * **Rank 3:** 🥉 **Second Runner-Up**
 
@@ -277,7 +277,7 @@ To ensure 100% integrity across all computer laboratories, the following automat
 
 | Infraction | Detection Mechanism | Penalty / Action |
 | :--- | :--- | :--- |
-| **Active Browser Extensions** | Automated client-side probe ([useExtensionDetector.js](file:///o:/Festronix2k26_TechNova/client/src/hooks/useExtensionDetector.js)) | **Login Input Locked.** Contestant cannot type or sign in until all extensions are removed/disabled. |
+| **Active Browser Extensions** | Automated client-side probe ([useExtensionDetector.js](file:///o:/Festnovex/client/src/hooks/useExtensionDetector.js)) | **Login Input Locked.** Contestant cannot type or sign in until all extensions are removed/disabled. |
 | **Tab Switching / Window Unfocus** | `document.hidden` browser telemetry logged to `/api/anticheat/log` | **Warning on 1st & 2nd offense.** 3rd offense triggers coordinator review and **-5 Marks penalty**. |
 | **DevTools / Inspect Shortcut (F12, Ctrl+Shift+I)** | Event key listener intercepted & blocked | Keystroke cancelled; telemetry signal dispatched to server. |
 | **External AI Assistance (ChatGPT, Monica, etc.)** | Extension probe + physical proctor monitoring | **Immediate Disqualification (DQ)** from tournament. |
@@ -291,7 +291,7 @@ All Lab Coordinators must adhere to the following 5-step grading protocol for Ro
 
 1. **Verify Identity:** Check contestant badge against system ID (`TN2026-xxx`).
 2. **Terminal Inspection:** Require the student to compile and run their code in their IDE / terminal.
-3. **Inspect Output:** Verify output against the problem's expected output specified in [`Festronix_TechNova_2026_Questions_Bank.xlsx`](file:///o:/Festronix2k26_TechNova/Festronix_TechNova_2026_Questions_Bank.xlsx).
+3. **Inspect Output:** Verify output against the problem's expected output specified in [`Festnovex_Festnovex_2026_Questions_Bank.xlsx`](file:///o:/Festnovex/Festnovex_Festnovex_2026_Questions_Bank.xlsx).
 4. **Conduct 30-Second Viva:** Ask candidate to explain the line(s) changed and why the bug occurred.
 5. **Enter PIN & Marks:** Open Coordinator Modal on participant workstation or coordinator portal, input assigned 4-digit PIN (e.g. `1504` for `ECO-04`), select awarded marks (0–10), and submit.
 
@@ -301,13 +301,13 @@ All Lab Coordinators must adhere to the following 5-step grading protocol for Ro
 
 | Award Category | Qualification Criteria | Recognition |
 | :--- | :--- | :--- |
-| 🥇 **TechNova 2026 Champion (1st Place)** | Highest Total Cumulative Score $(R1 + R2 + R3)$ in Official Graded Cohort | Winner Trophy + Certificate of Excellence + Cash Award |
+| 🥇 **Festnovex 2026 Champion (1st Place)** | Highest Total Cumulative Score $(R1 + R2 + R3)$ in Official Graded Cohort | Winner Trophy + Certificate of Excellence + Cash Award |
 | 🥈 **First Runner-Up (2nd Place)** | 2nd Highest Cumulative Score in Official Graded Cohort | Trophy + Certificate of Excellence + Cash Award |
 | 🥉 **Second Runner-Up (3rd Place)** | 3rd Highest Cumulative Score in Official Graded Cohort | Trophy + Certificate of Excellence + Cash Award |
 | 🎖️ **Grand Finalist (Top 50% Cohort)** | Qualified for Round 3 Official Graded Cohort | Certificate of Merit |
 | 📜 **Round 2 Qualifier (Top 80% Cohort)** | Qualified for Round 2 Official Graded Cohort | Certificate of Participation & Round 2 Graded Qualification |
-| 📄 **All Participants (Universal)** | Successfully participated in Festronix TechNova 2026 | Certificate of Participation |
+| 📄 **All Participants (Universal)** | Successfully participated in Festnovex Festnovex 2026 | Certificate of Participation |
 
 ---
 
-*Official Event Evaluation Rubrics Approved for Festronix 2026 — TechNova by the Department of Computer Science & Engineering, K. Ramakrishnan College of Technology.*
+*Official Event Evaluation Rubrics Approved for Festnovex 2026 — Festnovex by the Department of Computer Science & Engineering, K. Ramakrishnan College of Technology.*

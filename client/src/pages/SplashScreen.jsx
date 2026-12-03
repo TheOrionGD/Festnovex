@@ -6,19 +6,19 @@ export default function SplashScreen() {
   const { setCurrentScreen, leaderboard, eventState } = useApp();
   const [progress, setProgress] = useState(0);
   const [isReady, setIsReady] = useState(false);
-  const [activeTab] = useState('welcome_technova.cpp');
+  const [activeTab] = useState('welcome_festnovex.cpp');
 
   const fullCodeLines = [
-    { num: 1, tokens: [{ text: '// FESTRONIX 2026 — TECHNOVA PORTAL INITIALIZATION', color: 'text-zinc-500' }] },
-    { num: 2, tokens: [{ text: '#include', color: 'text-[#DC2626] font-bold' }, { text: ' <technova/welcome.h>', color: 'text-amber-400' }] },
-    { num: 3, tokens: [{ text: 'using namespace', color: 'text-[#DC2626] font-bold' }, { text: ' festronix::cse;', color: 'text-zinc-200' }] },
+    { num: 1, tokens: [{ text: '// FESTNOVEX 2026 — FESTNOVEX PORTAL INITIALIZATION', color: 'text-zinc-500' }] },
+    { num: 2, tokens: [{ text: '#include', color: 'text-[#DC2626] font-bold' }, { text: ' <festnovex/welcome.h>', color: 'text-amber-400' }] },
+    { num: 3, tokens: [{ text: 'using namespace', color: 'text-[#DC2626] font-bold' }, { text: ' festnovex::cse;', color: 'text-zinc-200' }] },
     { num: 4, tokens: [{ text: '', color: '' }] },
     { num: 5, tokens: [{ text: 'template', color: 'text-[#DC2626]' }, { text: '<typename Participant>', color: 'text-zinc-400' }] },
     { num: 6, tokens: [{ text: 'class', color: 'text-[#DC2626] font-bold' }, { text: ' WelcomeProtocol {', color: 'text-white' }] },
     { num: 7, tokens: [{ text: 'public:', color: 'text-rose-400' }] },
     { num: 8, tokens: [{ text: '  auto', color: 'text-[#DC2626]' }, { text: ' openSymposiumPortal(', color: 'text-amber-300' }, { text: 'Participant', color: 'text-rose-300' }, { text: '& p) {', color: 'text-white' }] },
-    { num: 9, tokens: [{ text: '    // Welcoming first-time participant to FESTRONIX 2026', color: 'text-zinc-500' }] },
-    { num: 10, tokens: [{ text: '    std::cout << ', color: 'text-zinc-200' }, { text: '"Welcome to TECHNOVA 2026!\\n"', color: 'text-rose-400' }, { text: ';', color: 'text-zinc-400' }] },
+    { num: 9, tokens: [{ text: '    // Welcoming first-time participant to FESTNOVEX 2026', color: 'text-zinc-500' }] },
+    { num: 10, tokens: [{ text: '    std::cout << ', color: 'text-zinc-200' }, { text: '"Welcome to FESTNOVEX 2026!\\n"', color: 'text-rose-400' }, { text: ';', color: 'text-zinc-400' }] },
     { num: 11, tokens: [{ text: '    if', color: 'text-[#DC2626] font-bold' }, { text: ' (p.isFirstTimeVisitor()) {', color: 'text-white' }] },
     { num: 12, tokens: [{ text: '      p.loadEventOverview();', color: 'text-amber-300' }] },
     { num: 13, tokens: [{ text: '      p.grantPortalAccess();', color: 'text-amber-300' }] },
@@ -90,7 +90,7 @@ export default function SplashScreen() {
         <div className="space-y-2 max-w-xl text-center">
           <h1 className="text-3xl sm:text-5xl font-black tracking-tight text-zinc-900 dark:text-white uppercase font-sans sm:font-mono drop-shadow-sm flex items-center justify-center gap-2">
             {isReady && <Sparkles className="w-8 h-8 text-[#D60303] animate-pulse hidden sm:inline-block" />}
-            <span>TECHNOVA COMPETITION PORTAL</span>
+            <span>FESTNOVEX COMPETITION PORTAL</span>
           </h1>
           <p className="text-xs sm:text-sm text-zinc-600 dark:text-zinc-400 font-medium leading-relaxed max-w-md mx-auto">
             Server authentication & participant access module. Enter your assigned User ID and Password to launch your workstation.

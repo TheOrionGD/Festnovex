@@ -302,7 +302,7 @@ export default function CoordinatorPortal() {
         const idxNum = startIdx + i;
         generatedList.push({
           name: `Participant ${String(idxNum).padStart(3, '0')}`,
-          email: `participant${idxNum}@technova.edu`,
+          email: `participant${idxNum}@festnovex.edu`,
           department: genDept,
           year: genYear,
           college: genCollege
@@ -627,7 +627,7 @@ export default function CoordinatorPortal() {
               </div>
               <div>
                 <span className="text-[10px] font-mono font-bold text-[#D60303] uppercase tracking-widest">COORDINATOR CONTROL CENTER</span>
-                <h2 className="text-xl font-bold text-zinc-900 dark:text-white">TECHNOVA CONTENT & VERIFICATION WORKSPACE</h2>
+                <h2 className="text-xl font-bold text-zinc-900 dark:text-white">FESTNOVEX CONTENT & VERIFICATION WORKSPACE</h2>
                 <p className="text-xs text-zinc-600 dark:text-[#a1a1aa] font-medium">Manage competition participants, questions, and physical lab terminal verification.</p>
               </div>
             </div>
@@ -997,7 +997,7 @@ export default function CoordinatorPortal() {
                               <div key={pid} className="p-2 bg-white rounded-lg border border-[#595959]/20 flex items-center justify-between shadow-2xs">
                                 <div>
                                   <p className="font-bold text-[#D60303]">{pid}</p>
-                                  <p className="text-[10px] text-[#595959]">participant{num}@technova.edu</p>
+                                  <p className="text-[10px] text-[#595959]">participant{num}@festnovex.edu</p>
                                 </div>
                                 <span className="px-1.5 py-0.5 rounded bg-amber-100 text-amber-900 font-bold text-[9px]">
                                   Pass: {pid}
@@ -1055,7 +1055,7 @@ export default function CoordinatorPortal() {
                         required
                         value={partEmail}
                         onChange={(e) => setPartEmail(e.target.value)}
-                        placeholder="alex@technova.edu"
+                        placeholder="alex@festnovex.edu"
                         className="w-full px-3 py-2 bg-[#EFEEEA] border border-[#595959] rounded-xl outline-none"
                       />
                     </div>
@@ -1124,14 +1124,14 @@ export default function CoordinatorPortal() {
                     rows="6"
                     value={bulkJsonInput}
                     onChange={(e) => setBulkJsonInput(e.target.value)}
-                    placeholder={`[\n  { "name": "Sarah Connor", "email": "sarah@technova.edu", "department": "CSE", "year": "III" },\n  { "name": "Marcus Wright", "email": "marcus@technova.edu", "department": "CSE", "year": "III" }\n]`}
+                    placeholder={`[\n  { "name": "Sarah Connor", "email": "sarah@festnovex.edu", "department": "CSE", "year": "III" },\n  { "name": "Marcus Wright", "email": "marcus@festnovex.edu", "department": "CSE", "year": "III" }\n]`}
                     className="w-full p-3 font-mono text-xs bg-[#EFEEEA] border border-[#595959] rounded-xl outline-none"
                   />
 
                   <div className="flex justify-end gap-2">
                     <button
                       type="button"
-                      onClick={() => setBulkJsonInput(`[\n  { "name": "Demo Participant 1", "email": "p1@technova.edu", "department": "CSE", "year": "III" },\n  { "name": "Demo Participant 2", "email": "p2@technova.edu", "department": "CSE", "year": "III" }\n]`)}
+                      onClick={() => setBulkJsonInput(`[\n  { "name": "Demo Participant 1", "email": "p1@festnovex.edu", "department": "CSE", "year": "III" },\n  { "name": "Demo Participant 2", "email": "p2@festnovex.edu", "department": "CSE", "year": "III" }\n]`)}
                       className="px-4 py-2 rounded-xl bg-[#595959]/20 text-[#595959] font-bold text-xs"
                     >
                       Load Sample Template

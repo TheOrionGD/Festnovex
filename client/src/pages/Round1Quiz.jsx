@@ -103,10 +103,10 @@ export default function Round1Quiz() {
       }
 
       // Check local cache first so offline participants never lose questions
-      const cachedQuestions = localStorage.getItem(`technova_r1_questions_${pid}`);
-      const cachedAnswers = localStorage.getItem(`technova_r1_answers_${pid}`);
-      const cachedAttemptId = localStorage.getItem(`technova_r1_attemptId_${pid}`);
-      const cachedGrading = localStorage.getItem(`technova_r1_gradingStatus_${pid}`);
+      const cachedQuestions = localStorage.getItem(`festnovex_r1_questions_${pid}`);
+      const cachedAnswers = localStorage.getItem(`festnovex_r1_answers_${pid}`);
+      const cachedAttemptId = localStorage.getItem(`festnovex_r1_attemptId_${pid}`);
+      const cachedGrading = localStorage.getItem(`festnovex_r1_gradingStatus_${pid}`);
 
       if (cachedQuestions) {
         try {
@@ -144,13 +144,13 @@ export default function Round1Quiz() {
           setUserAnswers(mergedAnswers);
 
           // Update local cache
-          localStorage.setItem(`technova_r1_questions_${pid}`, JSON.stringify(checkData.questions || []));
-          localStorage.setItem(`technova_r1_attemptId_${pid}`, checkData.attemptId);
-          localStorage.setItem(`technova_r1_answers_${pid}`, JSON.stringify(mergedAnswers));
+          localStorage.setItem(`festnovex_r1_questions_${pid}`, JSON.stringify(checkData.questions || []));
+          localStorage.setItem(`festnovex_r1_attemptId_${pid}`, checkData.attemptId);
+          localStorage.setItem(`festnovex_r1_answers_${pid}`, JSON.stringify(mergedAnswers));
 
           if (checkData.gradingStatus) {
             setGradingStatus(checkData.gradingStatus);
-            localStorage.setItem(`technova_r1_gradingStatus_${pid}`, checkData.gradingStatus);
+            localStorage.setItem(`festnovex_r1_gradingStatus_${pid}`, checkData.gradingStatus);
             if (checkData.gradingStatus === 'non_graded') setShowNonGradedInfo(true);
           }
 
@@ -179,13 +179,13 @@ export default function Round1Quiz() {
           setUserAnswers(startData.userAnswers || {});
 
           // Cache to localStorage
-          localStorage.setItem(`technova_r1_questions_${pid}`, JSON.stringify(startData.questions || []));
-          localStorage.setItem(`technova_r1_attemptId_${pid}`, startData.attemptId);
-          localStorage.setItem(`technova_r1_answers_${pid}`, JSON.stringify(startData.userAnswers || {}));
+          localStorage.setItem(`festnovex_r1_questions_${pid}`, JSON.stringify(startData.questions || []));
+          localStorage.setItem(`festnovex_r1_attemptId_${pid}`, startData.attemptId);
+          localStorage.setItem(`festnovex_r1_answers_${pid}`, JSON.stringify(startData.userAnswers || {}));
 
           if (startData.gradingStatus) {
             setGradingStatus(startData.gradingStatus);
-            localStorage.setItem(`technova_r1_gradingStatus_${pid}`, startData.gradingStatus);
+            localStorage.setItem(`festnovex_r1_gradingStatus_${pid}`, startData.gradingStatus);
             if (startData.gradingStatus === 'non_graded') setShowNonGradedInfo(true);
           }
           if (startData.endsAt) {
@@ -226,7 +226,7 @@ export default function Round1Quiz() {
     const pid = currentUser?.id;
     let latestAnswers = { ...userAnswers };
     if (pid) {
-      const cachedAnswersStr = localStorage.getItem(`technova_r1_answers_${pid}`);
+      const cachedAnswersStr = localStorage.getItem(`festnovex_r1_answers_${pid}`);
       if (cachedAnswersStr) {
         try {
           const parsed = JSON.parse(cachedAnswersStr);
@@ -251,7 +251,7 @@ export default function Round1Quiz() {
         setIsSubmitted(true);
         if (markRoundCompletedByUser) markRoundCompletedByUser(1);
         fetchLeaderboard();
-        if (pid) localStorage.removeItem(`technova_r1_answers_${pid}`);
+        if (pid) localStorage.removeItem(`festnovex_r1_answers_${pid}`);
       } else {
         alert(data.message);
       }
@@ -294,7 +294,7 @@ export default function Round1Quiz() {
   useEffect(() => {
     if (isOffline || isSubmitted || !currentUser?.id) return;
     const pid = currentUser.id;
-    const cachedAnswersStr = localStorage.getItem(`technova_r1_answers_${pid}`);
+    const cachedAnswersStr = localStorage.getItem(`festnovex_r1_answers_${pid}`);
     if (!cachedAnswersStr) return;
 
     let localAnswers = null;
@@ -337,7 +337,7 @@ export default function Round1Quiz() {
     // Store in local storage immediately so selections are preserved offline
     const pid = currentUser?.id;
     if (pid) {
-      localStorage.setItem(`technova_r1_answers_${pid}`, JSON.stringify(updatedAnswers));
+      localStorage.setItem(`festnovex_r1_answers_${pid}`, JSON.stringify(updatedAnswers));
     }
 
     // Auto-advance to next question smoothly after 250ms
@@ -514,7 +514,7 @@ export default function Round1Quiz() {
 
                 <div className="space-y-2">
                   <span className="text-xs font-mono font-bold text-[#D60303] uppercase tracking-widest">ROUND 1 COMPLETED</span>
-                  <h3 className="text-2xl font-black text-zinc-900 dark:text-white">TECHNOVA QUIZ MASTER</h3>
+                  <h3 className="text-2xl font-black text-zinc-900 dark:text-white">FESTNOVEX QUIZ MASTER</h3>
                   <p className="text-xs text-zinc-600 dark:text-[#a1a1aa] font-medium max-w-md mx-auto">
                     Congratulations! You have completed Round 1. Your attempt is scored and stored securely.
                   </p>

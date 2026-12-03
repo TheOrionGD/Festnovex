@@ -1,7 +1,7 @@
 {
-  "name": "technova-server",
+  "name": "festnovex-server",
   "version": "1.0.0",
-  "description": "Technova Event Management System Backend",
+  "description": "Festnovex Event Management System Backend",
   "main": "src/server.js",
   "type": "module",
   "scripts": {

@@ -853,7 +853,7 @@ app.delete('/api/users/:id', async (req, res) => {
 app.get('/', (req, res) => {
   res.json({
     success: true,
-    message: 'Technova 2026 Event Management Server is running.',
+    message: 'Festnovex 2026 Event Management Server is running.',
     health: '/api/health',
     status: '/api/event/status'
   });
@@ -3702,5 +3702,5 @@ io.on('connection', (socket) => {
 
 const PORT = process.env.PORT ?? 5000;
 server.listen(PORT, () => {
-  console.log(`TECHNOVA Data Server running on port ${PORT}`);
+  console.log(`FESTNOVEX Data Server running on port ${PORT}`);
 });

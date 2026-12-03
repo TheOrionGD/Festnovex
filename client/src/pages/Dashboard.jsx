@@ -93,7 +93,7 @@ export default function Dashboard() {
               <FileText className="w-5 h-5" />
               <span className="text-xs font-mono font-bold uppercase tracking-widest">OFFICIAL REGULATIONS</span>
             </div>
-            <h2 className="text-2xl font-black text-zinc-900 dark:text-white">TECHNOVA 2026 Event Rules & Guidelines</h2>
+            <h2 className="text-2xl font-black text-zinc-900 dark:text-white">FESTNOVEX 2026 Event Rules & Guidelines</h2>
             <p className="text-xs text-zinc-500 dark:text-[#a1a1aa] font-medium">
               Department of Computer Science and Engineering National Level Technical Symposium Rules.
             </p>
@@ -262,7 +262,7 @@ export default function Dashboard() {
             </div>
             <h2 className="text-2xl font-black text-zinc-900 dark:text-white">Help & Support Desk</h2>
             <p className="text-xs text-zinc-500 dark:text-[#a1a1aa] font-medium">
-              Need assistance during TECHNOVA 2026? Reach out to our student and faculty coordinators.
+              Need assistance during FESTNOVEX 2026? Reach out to our student and faculty coordinators.
             </p>
           </div>
 

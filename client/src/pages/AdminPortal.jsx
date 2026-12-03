@@ -248,7 +248,7 @@ export default function AdminPortal() {
               </div>
               <div>
                 <span className="text-[10px] font-mono font-bold text-[#A30B1A] uppercase tracking-widest">SUPER ADMIN</span>
-                <h2 className="text-xl font-bold text-[#A30B1A]">TECHNOVA SYMPOSIUM CONTROL CENTER</h2>
+                <h2 className="text-xl font-bold text-[#A30B1A]">FESTNOVEX SYMPOSIUM CONTROL CENTER</h2>
                 <p className="text-xs text-[#595959] font-medium">Manage event states, coordinator accounts, user credential authentication records, and question banks.</p>
               </div>
             </div>
@@ -456,7 +456,7 @@ export default function AdminPortal() {
                         required
                         value={coordEmail}
                         onChange={(e) => setCoordEmail(e.target.value)}
-                        placeholder="coord7@technova.edu"
+                        placeholder="coord7@festnovex.edu"
                         className="w-full px-3 py-2 bg-[#EFEEEA] border border-[#595959] rounded-xl outline-none"
                       />
                     </div>

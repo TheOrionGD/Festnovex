@@ -1,5 +1,5 @@
-// TECHNOVA Official Strict 5-Color Design Tokens
-export const TECHNOVA_COLORS = {
+// FESTNOVEX Official Strict 5-Color Design Tokens
+export const FESTNOVEX_COLORS = {
   // Official Hex Values
   gray: "#595959",
   offWhite: "#EFEEEA",
@@ -15,4 +15,4 @@ export const TECHNOVA_COLORS = {
   deep: "#A30B1A",
 };
 
-export default TECHNOVA_COLORS;
+export default FESTNOVEX_COLORS;

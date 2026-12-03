@@ -459,7 +459,7 @@ export default function Round3Hunt() {
                   </h3>
                   <p className="text-xs text-zinc-600 dark:text-[#a1a1aa] font-medium max-w-md mx-auto">
                     {solvedClueIds.length === totalSteps 
-                      ? 'Flawless performance! You successfully solved all station clues in TECHNOVA 2026.'
+                      ? 'Flawless performance! You successfully solved all station clues in FESTNOVEX 2026.'
                       : `You have completed your journey through all ${totalSteps} stations of the Tech Hunt.`}
                   </p>
                 </div>

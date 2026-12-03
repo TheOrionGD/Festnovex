@@ -3,22 +3,22 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --color-technova-gray: #595959;
-  --color-technova-offwhite: #EFEEEA;
-  --color-technova-red: #D60303;
-  --color-technova-muted-red: #C23D31;
-  --color-technova-deep-red: #A30B1A;
+  --color-festnovex-gray: #595959;
+  --color-festnovex-offwhite: #EFEEEA;
+  --color-festnovex-red: #D60303;
+  --color-festnovex-muted-red: #C23D31;
+  --color-festnovex-deep-red: #A30B1A;
 
-  --color-technova-neutral: #595959;
-  --color-technova-surface: #EFEEEA;
-  --color-technova-primary: #D60303;
-  --color-technova-secondary: #C23D31;
-  --color-technova-deep: #A30B1A;
+  --color-festnovex-neutral: #595959;
+  --color-festnovex-surface: #EFEEEA;
+  --color-festnovex-primary: #D60303;
+  --color-festnovex-secondary: #C23D31;
+  --color-festnovex-deep: #A30B1A;
 
-  --color-technova-black: #09090b;
-  --color-technova-dark: #0f0f11;
-  --color-technova-card: #141417;
-  --color-technova-border: #27272a;
+  --color-festnovex-black: #09090b;
+  --color-festnovex-dark: #0f0f11;
+  --color-festnovex-card: #141417;
+  --color-festnovex-border: #27272a;
 }
 
 /* ═══════════════════════════════════════════════════════════════════════════

@@ -90,7 +90,7 @@ export default function LandingPage() {
 
   const faqs = [
     {
-      q: "What is the team size for TECHNOVA 2026?",
+      q: "What is the team size for FESTNOVEX 2026?",
       a: "Each team consists of 2 members. Both members must actively participate throughout all event rounds."
     },
     {
@@ -128,7 +128,7 @@ export default function LandingPage() {
             <div className="h-4 w-[1px] bg-zinc-200 dark:bg-zinc-800 hidden sm:block" />
             <div className="flex items-center gap-1.5">
               <div className="w-5 h-5 rounded bg-[#D60303] p-0.5 flex items-center justify-center overflow-hidden">
-                <img src="/technova_icon.jpg" alt="Technova Icon" className="w-full h-full object-cover rounded" />
+                <img src="/festnovex_icon.jpg" alt="Festnovex Icon" className="w-full h-full object-cover rounded" />
               </div>
               <span className="text-sm font-black tracking-tight text-zinc-900 dark:text-white font-mono">
                 TECH<span className="text-[#D60303]">NOVA</span>
@@ -197,13 +197,13 @@ export default function LandingPage() {
         {/* Top Technical Badge */}
         <div className={`inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-red-950/30 border border-red-500/70 text-[#D60303] dark:text-red-400 font-mono text-xs font-semibold shadow-xs reveal-init ${heroVisible ? 'revealed' : ''}`}>
           <Sparkles className="w-3.5 h-3.5 text-[#D60303] dark:text-red-400 animate-pulse" />
-          <span>FESTRONIX 2026 • DEPARTMENT OF COMPUTER SCIENCE & ENGINEERING</span>
+          <span>FESTNOVEX 2026 • DEPARTMENT OF COMPUTER SCIENCE & ENGINEERING</span>
         </div>
 
         {/* Hero Title Hierarchy */}
         <div className={`space-y-2 reveal-init stagger-delay-1 ${heroVisible ? 'revealed' : ''}`}>
           <p className="text-xs sm:text-sm font-mono tracking-widest text-zinc-500 dark:text-[#a1a1aa] uppercase font-semibold">
-            FESTRONIX 2026
+            FESTNOVEX 2026
           </p>
           <h1 className="text-4xl sm:text-6xl font-black tracking-tight leading-tight text-zinc-900 dark:text-white">
             TECH<span className="text-[#D60303]">NOVA</span>
@@ -250,7 +250,7 @@ export default function LandingPage() {
                 </div>
                 <span className="ml-2 text-zinc-800 dark:text-zinc-200 text-[11px] font-semibold flex items-center gap-1.5">
                   <FileCode className="w-3.5 h-3.5 text-[#D60303]" />
-                  welcome_technova.cpp
+                  welcome_festnovex.cpp
                 </span>
               </div>
               <div className="flex items-center gap-3 text-[10px] text-zinc-500 dark:text-[#71717a]">
@@ -269,11 +269,11 @@ export default function LandingPage() {
                   <p>01</p><p>02</p><p>03</p><p>04</p><p>05</p><p>06</p><p>07</p><p>08</p>
                 </div>
                 <div className="space-y-1 font-mono text-[11px]">
-                  <p><span className="text-[#ef4444]">#include</span> <span className="text-[#22c55e]">&lt;technova/symposium.hpp&gt;</span></p>
-                  <p><span className="text-[#ef4444]">using namespace</span> <span className="text-zinc-800 dark:text-[#f4f4f5]">festronix2026;</span></p>
+                  <p><span className="text-[#ef4444]">#include</span> <span className="text-[#22c55e]">&lt;festnovex/symposium.hpp&gt;</span></p>
+                  <p><span className="text-[#ef4444]">using namespace</span> <span className="text-zinc-800 dark:text-[#f4f4f5]">festnovex2026;</span></p>
                   <p><span className="text-zinc-400 dark:text-[#a1a1aa]"></span></p>
                   <p><span className="text-[#60a5fa]">int</span> <span className="text-[#eab308]">main</span>() &#123;</p>
-                  <p className="pl-4"><span className="text-zinc-600 dark:text-[#a1a1aa]">CompetitionEngine</span> engine(<span className="text-[#22c55e]">"TECHNOVA 2026"</span>);</p>
+                  <p className="pl-4"><span className="text-zinc-600 dark:text-[#a1a1aa]">CompetitionEngine</span> engine(<span className="text-[#22c55e]">"FESTNOVEX 2026"</span>);</p>
                   <p className="pl-4">engine.<span className="text-[#60a5fa]">verifyParticipantCredentials</span>();</p>
                   <p className="pl-4"><span className="text-[#ef4444]">return</span> engine.<span className="text-[#22c55e]">startCompetitionPipeline</span>();</p>
                   <p>&#125;</p>
@@ -380,7 +380,7 @@ export default function LandingPage() {
             Symposium Brochure & Announcement
           </h2>
           <p className="text-xs text-zinc-500 dark:text-[#a1a1aa] max-w-xl mx-auto font-normal">
-            Official TECHNOVA 2026 schedule, rules, and departmental guidelines.
+            Official FESTNOVEX 2026 schedule, rules, and departmental guidelines.
           </p>
         </div>
 
@@ -389,7 +389,7 @@ export default function LandingPage() {
           <div className="md:col-span-5 relative rounded-lg overflow-hidden border border-red-500/60 aspect-[3/4] bg-zinc-900 group cursor-pointer" onClick={() => setShowPosterModal(true)}>
             <img
               src="/poster.png"
-              alt="TECHNOVA 2026 Official Event Poster"
+              alt="FESTNOVEX 2026 Official Event Poster"
               className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
             />
             <div className="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-xs font-mono font-bold">
@@ -403,7 +403,7 @@ export default function LandingPage() {
               <span className="px-3 py-1 rounded-md bg-red-950/40 border border-red-500/70 text-[#D60303] dark:text-red-400 text-[10px] font-mono font-bold micro-hover-badge">
                 NATIONAL LEVEL SYMPOSIUM
               </span>
-              <h3 className="text-2xl font-black text-zinc-900 dark:text-white mt-2">TECHNOVA 2026 BROCHURE</h3>
+              <h3 className="text-2xl font-black text-zinc-900 dark:text-white mt-2">FESTNOVEX 2026 BROCHURE</h3>
               <p className="text-xs text-zinc-500 dark:text-[#a1a1aa]">"Ideas Today, A Smarter Tomorrow"</p>
             </div>
 
@@ -420,7 +420,7 @@ export default function LandingPage() {
                 <MapPin className="w-4 h-4 text-[#D60303] shrink-0 mt-0.5 micro-hover-icon" />
                 <div>
                   <span className="font-bold text-zinc-900 dark:text-white block">Venue Location</span>
-                  <span>Technova: Lab 1 & 2 → Circuit Block, 3rd Floor</span>
+                  <span>Festnovex: Lab 1 & 2 → Circuit Block, 3rd Floor</span>
                 </div>
               </div>
 
@@ -611,7 +611,7 @@ export default function LandingPage() {
               <h3 className="font-mono font-bold text-zinc-900 dark:text-white text-sm uppercase">Podium Awards & Trophy</h3>
             </div>
             <p className="text-xs text-zinc-600 dark:text-[#a1a1aa] leading-relaxed font-normal">
-              Final winners receive the official TECHNOVA 2026 Symposium Trophy and cash awards. Digital certificates provided to all qualifiers.
+              Final winners receive the official FESTNOVEX 2026 Symposium Trophy and cash awards. Digital certificates provided to all qualifiers.
             </p>
           </div>
         </div>
@@ -628,7 +628,7 @@ export default function LandingPage() {
           </div>
 
           <h2 className="text-2xl sm:text-4xl font-black text-white tracking-tight">
-            TECHNOVA COMPETITION PORTAL
+            FESTNOVEX COMPETITION PORTAL
           </h2>
 
           <p className="text-xs sm:text-sm text-zinc-300 dark:text-[#a1a1aa] max-w-xl mx-auto font-normal">
@@ -758,7 +758,7 @@ export default function LandingPage() {
             <img src="/college.png" alt="KRCT Logo" className="h-8 w-auto object-contain" />
             <div className="text-xs text-zinc-500 dark:text-[#71717a] font-medium">
               <span className="font-bold text-zinc-900 dark:text-white block">DEPARTMENT OF COMPUTER SCIENCE & ENGINEERING</span>
-              <span>K. Ramakrishnan College of Technology • TECHNOVA / FESTRONIX 2026</span>
+              <span>K. Ramakrishnan College of Technology • FESTNOVEX / FESTNOVEX 2026</span>
             </div>
           </div>
 
@@ -766,9 +766,9 @@ export default function LandingPage() {
             <span className="text-emerald-600 dark:text-[#22c55e] flex items-center gap-1.5 font-bold">
               <span className="w-2 h-2 rounded-full bg-emerald-500 dark:bg-[#22c55e] animate-ping" /> SYSTEM STATUS: ONLINE
             </span>
-            <span>© 2026 TECHNOVA</span>
+            <span>© 2026 FESTNOVEX</span>
             <span className="text-[10px] text-zinc-400/80 dark:text-zinc-600/80 font-normal select-none">
-              The system is built for TechNova
+              The system is built for Festnovex
             </span>
           </div>
         </div>
@@ -779,7 +779,7 @@ export default function LandingPage() {
         <div className="fixed inset-0 z-50 bg-black/80 backdrop-blur-md flex items-center justify-center p-4 animate-hero-entrance">
           <div className="relative max-w-3xl w-full max-h-[90vh] bg-white dark:bg-[#0f0f11] rounded-xl border border-zinc-300 dark:border-[#27272a] overflow-hidden flex flex-col shadow-2xl">
             <div className="p-3 bg-zinc-100 dark:bg-[#141417] border-b border-zinc-200 dark:border-[#27272a] flex items-center justify-between">
-              <span className="text-xs font-mono font-bold text-zinc-900 dark:text-white">TECHNOVA 2026 OFFICIAL BROCHURE</span>
+              <span className="text-xs font-mono font-bold text-zinc-900 dark:text-white">FESTNOVEX 2026 OFFICIAL BROCHURE</span>
               <button
                 onClick={() => setShowPosterModal(false)}
                 className="p-1 rounded text-zinc-500 dark:text-[#a1a1aa] hover:text-zinc-900 dark:hover:text-white hover:bg-zinc-200 dark:hover:bg-[#27272a] transition cursor-pointer"

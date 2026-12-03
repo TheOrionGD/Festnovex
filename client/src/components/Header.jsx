@@ -43,13 +43,13 @@ export default function Header() {
           }}
         >
           <div className="w-9 h-9 rounded-lg bg-white dark:bg-[#141417] border border-red-500/60 p-1 flex items-center justify-center shadow-md transition-all duration-200 group-hover:border-[#D60303] overflow-hidden">
-            <img src="/technova_icon.jpg" alt="Technova Icon" className="w-full h-full object-cover rounded-md" />
+            <img src="/festnovex_icon.jpg" alt="Festnovex Icon" className="w-full h-full object-cover rounded-md" />
           </div>
           <div>
             <h1 className="text-base font-bold tracking-tight text-zinc-900 dark:text-white flex items-center gap-2 font-mono">
-              FESTRONIX 2026
+              FESTNOVEX 2026
               <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-[#D60303] text-white border border-red-400 shadow-xs">
-                TECHNOVA
+                FESTNOVEX
               </span>
             </h1>
             <p className="text-xs text-[#595959] dark:text-[#a1a1aa] font-medium font-mono">CSE Symposium — Competition System</p>
@@ -177,7 +177,7 @@ export default function Header() {
         {currentUser ? (
           <div className="flex items-center gap-3 pl-3 border-l border-red-500/40">
             <div className="w-9 h-9 rounded-full bg-white dark:bg-[#141417] border border-red-500/60 flex items-center justify-center shadow-xs transition-transform hover:scale-105 overflow-hidden p-0.5" title={currentUser.name}>
-              <img src="/technova_icon.jpg" alt={currentUser.name} className="w-full h-full object-cover rounded-full" />
+              <img src="/festnovex_icon.jpg" alt={currentUser.name} className="w-full h-full object-cover rounded-full" />
             </div>
             <div className="text-left hidden sm:block">
               <div className="flex items-center gap-1.5">

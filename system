@@ -1,16 +1,16 @@
-Yes. Based on the process we've finalized, I would build this as a **single React + JavaScript TECHNOVA Event Management System**, not as three disconnected tools.
+Yes. Based on the process we've finalized, I would build this as a **single React + JavaScript FESTNOVEX Event Management System**, not as three disconnected tools.
 
 Below is a master prompt you can give directly to a coding agent such as Cursor, Claude Code, Gemini, or another development agent.
 
 ````markdown
-# TECHNOVA — DECODE, DEBUG & DISCOVER
+# FESTNOVEX — DECODE, DEBUG & DISCOVER
 ## Complete Symposium Event Management & Competition System
 
 You are a senior full-stack engineer, UI/UX engineer, database architect, and event-management-system designer.
 
 Build a complete production-ready web application called:
 
-**TECHNOVA — Decode, Debug & Discover**
+**FESTNOVEX — Decode, Debug & Discover**
 
 This is a technical symposium competition system consisting of three progressive rounds:
 
@@ -105,7 +105,7 @@ It is a controlled technical symposium competition system.
 The three rounds must work as a connected pipeline:
 
 ```text
-                    TECHNOVA
+                    FESTNOVEX
                        |
           DECODE • DEBUG • DISCOVER
                        |
@@ -201,7 +201,7 @@ Do not allow duplicate participant registration.
 Create a clean dashboard showing:
 
 ```text
-TECHNOVA 2026
+FESTNOVEX 2026
 
 Welcome, GODFREY
 
@@ -356,7 +356,7 @@ Create a professional quiz interface:
 
 ```text
 ------------------------------------------------
-TECHNOVA
+FESTNOVEX
 ROUND 1 — TECH QUIZ
 
 Participant: TN2026-034
@@ -673,7 +673,7 @@ Make the language configurable for future events.
 Example:
 
 ```text
-TECHNOVA
+FESTNOVEX
 ROUND 2 — DEBUG IT
 
 Problem 1
@@ -1107,7 +1107,7 @@ The system should support configurable route sequences.
 # 31. ROUND 3 PARTICIPANT SCREEN
 
 ```text
-TECHNOVA
+FESTNOVEX
 ROUND 3 — TECH HUNT
 
 Station 3
@@ -1790,7 +1790,7 @@ Never expose stack traces or internal database errors to participants.
 Use a clean structure such as:
 
 ```text
-technova/
+festnovex/
 │
 ├── client/
 │   ├── src/
@@ -2061,7 +2061,7 @@ Do not generate fake functionality just to make the UI appear complete.
 
 If a feature is not implemented, clearly mark it as TODO rather than pretending it works.
 
-The final application must be a cohesive, production-oriented **TECHNOVA Symposium Competition Management System** for:
+The final application must be a cohesive, production-oriented **FESTNOVEX Symposium Competition Management System** for:
 
 **ROUND 1 — KNOWLEDGE**
 

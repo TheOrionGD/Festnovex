@@ -9,7 +9,7 @@ export const AppProvider = ({ children }) => {
   // Navigation Screens: 'splash' | 'landing' | 'login' | 'dashboard' | 'round1' | 'round2' | 'round3' | 'admin' | 'coordinator'
   const [currentUser, setCurrentUser] = useState(() => {
     try {
-      const saved = localStorage.getItem('technova_user');
+      const saved = localStorage.getItem('festnovex_user');
       return saved ? JSON.parse(saved) : null;
     } catch {
       return null;
@@ -18,7 +18,7 @@ export const AppProvider = ({ children }) => {
 
   const [currentScreen, setCurrentScreenState] = useState(() => {
     try {
-      const saved = localStorage.getItem('technova_user');
+      const saved = localStorage.getItem('festnovex_user');
       if (saved) {
         const u = JSON.parse(saved);
         if (u.role === 'ADMIN') return 'admin';
@@ -124,11 +124,11 @@ export const AppProvider = ({ children }) => {
 
   // Theme state: 'light' | 'dark'
   const [theme, setTheme] = useState(() => {
-    return localStorage.getItem('technova_theme') ?? 'light';
+    return localStorage.getItem('festnovex_theme') ?? 'light';
   });
 
   useEffect(() => {
-    localStorage.setItem('technova_theme', theme);
+    localStorage.setItem('festnovex_theme', theme);
     if (theme === 'dark') {
       document.documentElement.classList.add('dark');
     } else {
@@ -146,10 +146,10 @@ export const AppProvider = ({ children }) => {
   // Disqualification state (Frozen participant due to 3 anti-cheat violations)
   const [isDisqualified, setIsDisqualified] = useState(() => {
     try {
-      const savedUser = localStorage.getItem('technova_user');
+      const savedUser = localStorage.getItem('festnovex_user');
       const u = savedUser ? JSON.parse(savedUser) : null;
       if (u?.id) {
-        return localStorage.getItem(`technova_disqualified_${u.id}`) === 'true' || u.accountStatus === 'DISQUALIFIED';
+        return localStorage.getItem(`festnovex_disqualified_${u.id}`) === 'true' || u.accountStatus === 'DISQUALIFIED';
       }
     } catch {}
     return false;
@@ -157,10 +157,10 @@ export const AppProvider = ({ children }) => {
 
   const [disqualificationReason, setDisqualificationReason] = useState(() => {
     try {
-      const savedUser = localStorage.getItem('technova_user');
+      const savedUser = localStorage.getItem('festnovex_user');
       const u = savedUser ? JSON.parse(savedUser) : null;
       if (u?.id) {
-        return localStorage.getItem(`technova_disqualified_reason_${u.id}`) || '';
+        return localStorage.getItem(`festnovex_disqualified_reason_${u.id}`) || '';
       }
     } catch {}
     return '';
@@ -171,10 +171,10 @@ export const AppProvider = ({ children }) => {
 
   const [warningCount, setWarningCount] = useState(() => {
     try {
-      const savedUser = localStorage.getItem('technova_user');
+      const savedUser = localStorage.getItem('festnovex_user');
       const u = savedUser ? JSON.parse(savedUser) : null;
       if (u?.id) {
-        const c = localStorage.getItem(`technova_warnings_${u.id}`);
+        const c = localStorage.getItem(`festnovex_warnings_${u.id}`);
         return c ? parseInt(c, 10) : 0;
       }
     } catch {}
@@ -362,7 +362,7 @@ export const AppProvider = ({ children }) => {
   const [notifications, setNotifications] = useState([
     {
       id: 'notif-1',
-      title: 'TECHNOVA 2026 Welcome',
+      title: 'FESTNOVEX 2026 Welcome',
       message: 'Welcome to the Department of CSE Technical Symposium. Please review event rules.',
       time: 'Just now',
       read: false,
@@ -449,9 +449,9 @@ export const AppProvider = ({ children }) => {
           isDisqualifiedRef.current = true;
           setDisqualificationReason(data.reason || 'Disqualified due to malpractice');
           if (currentUser?.id) {
-            localStorage.setItem(`technova_disqualified_${currentUser.id}`, 'true');
+            localStorage.setItem(`festnovex_disqualified_${currentUser.id}`, 'true');
             if (data.reason) {
-              localStorage.setItem(`technova_disqualified_reason_${currentUser.id}`, data.reason);
+              localStorage.setItem(`festnovex_disqualified_reason_${currentUser.id}`, data.reason);
             }
           }
         }
@@ -464,9 +464,9 @@ export const AppProvider = ({ children }) => {
           setDisqualificationReason(null);
           setWarningCount(0);
           if (currentUser?.id) {
-            localStorage.removeItem(`technova_disqualified_${currentUser.id}`);
-            localStorage.removeItem(`technova_disqualified_reason_${currentUser.id}`);
-            localStorage.setItem(`technova_warnings_${currentUser.id}`, '0');
+            localStorage.removeItem(`festnovex_disqualified_${currentUser.id}`);
+            localStorage.removeItem(`festnovex_disqualified_reason_${currentUser.id}`);
+            localStorage.setItem(`festnovex_warnings_${currentUser.id}`, '0');
           }
         }
       });
@@ -527,7 +527,7 @@ export const AppProvider = ({ children }) => {
       const next = prev + 1;
       const pid = currentUser?.id;
       if (pid) {
-        localStorage.setItem(`technova_warnings_${pid}`, String(next));
+        localStorage.setItem(`festnovex_warnings_${pid}`, String(next));
       }
 
       const flag = {
@@ -551,8 +551,8 @@ export const AppProvider = ({ children }) => {
         isDisqualifiedRef.current = true;
         setDisqualificationReason(reason);
         if (pid) {
-          localStorage.setItem(`technova_disqualified_${pid}`, 'true');
-          localStorage.setItem(`technova_disqualified_reason_${pid}`, reason);
+          localStorage.setItem(`festnovex_disqualified_${pid}`, 'true');
+          localStorage.setItem(`festnovex_disqualified_reason_${pid}`, reason);
         }
 
         fetch(`${API_BASE}/anticheat/disqualify`, {
@@ -619,15 +619,15 @@ export const AppProvider = ({ children }) => {
 
       if (data.success && data.user) {
         if (data.token) {
-          localStorage.setItem('technova_token', data.token);
+          localStorage.setItem('festnovex_token', data.token);
         }
-        localStorage.setItem('technova_user', JSON.stringify(data.user));
+        localStorage.setItem('festnovex_user', JSON.stringify(data.user));
         setCurrentUser(data.user);
 
         const pid = data.user.id;
-        const isDisq = localStorage.getItem(`technova_disqualified_${pid}`) === 'true' || data.user.accountStatus === 'DISQUALIFIED';
-        const reason = localStorage.getItem(`technova_disqualified_reason_${pid}`) || '';
-        const wCount = parseInt(localStorage.getItem(`technova_warnings_${pid}`) || '0', 10);
+        const isDisq = localStorage.getItem(`festnovex_disqualified_${pid}`) === 'true' || data.user.accountStatus === 'DISQUALIFIED';
+        const reason = localStorage.getItem(`festnovex_disqualified_reason_${pid}`) || '';
+        const wCount = parseInt(localStorage.getItem(`festnovex_warnings_${pid}`) || '0', 10);
         setIsDisqualified(isDisq);
         isDisqualifiedRef.current = isDisq;
         setDisqualificationReason(reason);
@@ -652,8 +652,8 @@ export const AppProvider = ({ children }) => {
   };
 
   const logoutUser = () => {
-    localStorage.removeItem('technova_token');
-    localStorage.removeItem('technova_user');
+    localStorage.removeItem('festnovex_token');
+    localStorage.removeItem('festnovex_user');
     setIsDisqualified(false);
     isDisqualifiedRef.current = false;
     setDisqualificationReason('');
@@ -926,7 +926,7 @@ export const AppProvider = ({ children }) => {
     if (!pid) return false;
 
     // 1. Direct local storage submission marker
-    if (localStorage.getItem(`technova_r${roundNumber}_completed_${pid}`) === 'true') {
+    if (localStorage.getItem(`festnovex_r${roundNumber}_completed_${pid}`) === 'true') {
       return true;
     }
 
@@ -951,7 +951,7 @@ export const AppProvider = ({ children }) => {
   const markRoundCompletedByUser = (roundNumber) => {
     const pid = currentUser?.id;
     if (pid) {
-      localStorage.setItem(`technova_r${roundNumber}_completed_${pid}`, 'true');
+      localStorage.setItem(`festnovex_r${roundNumber}_completed_${pid}`, 'true');
     }
   };
 
@@ -1147,7 +1147,7 @@ export const AppProvider = ({ children }) => {
       {showOfflineToast && (
         <div className="fixed bottom-5 left-5 z-50 bg-zinc-900/95 backdrop-blur-md border border-red-600/80 rounded-2xl p-4 shadow-2xl max-w-sm flex items-center gap-3.5 text-white animate-slide-up select-none">
           <div className="w-10 h-10 rounded-xl bg-red-600/20 p-1 shrink-0 border border-red-500/40 flex items-center justify-center overflow-hidden">
-            <img src="/technova_icon.jpg" alt="Technova Favicon" className="w-full h-full object-cover rounded-lg" />
+            <img src="/festnovex_icon.jpg" alt="Festnovex Favicon" className="w-full h-full object-cover rounded-lg" />
           </div>
           <div className="text-left text-xs font-mono leading-tight space-y-1">
             <span className="font-bold text-red-500 block uppercase tracking-wider">SYSTEM OFFLINE</span>

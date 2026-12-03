@@ -111,7 +111,7 @@ export default function LoginPage() {
                 className="inline-flex items-center gap-3 cursor-pointer group"
               >
                 <div className="w-10 h-10 rounded-xl bg-white p-0.5 flex items-center justify-center shadow-md transition-transform duration-200 group-hover:scale-105 overflow-hidden border border-red-500/50">
-                  <img src="/technova_icon.jpg" alt="Technova Logo Icon" className="w-full h-full object-cover rounded-lg" />
+                  <img src="/festnovex_icon.jpg" alt="Festnovex Logo Icon" className="w-full h-full object-cover rounded-lg" />
                 </div>
                 <div>
                   <h2 className="text-xl font-black tracking-tight text-white leading-none font-mono flex items-center gap-1.5">
@@ -119,7 +119,7 @@ export default function LoginPage() {
                     <span>TECH<span className="text-red-200">NOVA</span></span>
                   </h2>
                   <span className="text-[10px] font-mono text-red-100 font-semibold tracking-wider uppercase block mt-0.5">
-                    FESTRONIX 2026
+                    FESTNOVEX 2026
                   </span>
                 </div>
               </div>

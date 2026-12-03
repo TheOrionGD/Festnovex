@@ -1,4 +1,4 @@
-# FESTRONIX TECHNOVA 2026 — Master System Documentation
+# FESTNOVEX FESTNOVEX 2026 — Master System Documentation
 
 > **Official Symposium Event Management & Competition Platform**  
 > *Department of Computer Science & Engineering | K. Ramakrishnan College of Technology (KRCT)*  
@@ -6,13 +6,13 @@
 
 > [!IMPORTANT]
 > **Bespoke & Event-Exclusive Architecture**  
-> Unlike generic or off-the-shelf competition platforms, **FESTRONIX Technova** is a **custom-engineered, purpose-built platform created uniquely and exclusively for this single event** (FESTRONIX 2026 Technical Symposium at KRCT). Every workflow—from server-side question randomization to browser extension anti-tamper locking, Round 2 physical terminal PIN verification, Round 3 multi-station treasure hunting, and official question bank exports—is tailored specifically to the exact operational structure, rules, and lab setup of the Technova competition.
+> Unlike generic or off-the-shelf competition platforms, **FESTNOVEX Festnovex** is a **custom-engineered, purpose-built platform created uniquely and exclusively for this single event** (FESTNOVEX 2026 Technical Symposium at KRCT). Every workflow—from server-side question randomization to browser extension anti-tamper locking, Round 2 physical terminal PIN verification, Round 3 multi-station treasure hunting, and official question bank exports—is tailored specifically to the exact operational structure, rules, and lab setup of the Festnovex competition.
 
 ---
 
 ## 1. Executive Overview
 
-**FESTRONIX Technova** is an end-to-end technical symposium event management and competitive examination system built specifically for the **FESTRONIX 2026 Symposium**. The software is uniquely crafted for this event's three progressive competition rounds:
+**FESTNOVEX Festnovex** is an end-to-end technical symposium event management and competitive examination system built specifically for the **FESTNOVEX 2026 Symposium**. The software is uniquely crafted for this event's three progressive competition rounds:
 
 1. **ROUND 1 — TECH QUIZ (Decode):** Automated multiple-choice technical examination powered by 100 curated CS questions across 10 domains, server-side Fisher-Yates question randomization, option shuffling, strict time tracking, and instant automated evaluation.
 2. **ROUND 2 — DEBUG IT (Debug):** Practical code debugging challenge powered by 50 multi-language problems (C, Python, Java, C++, JS) where participants fix code on local IDE terminals and request lab coordinators for physical terminal execution inspection and PIN-authenticated score verification.
@@ -20,11 +20,11 @@
 
 > [!TIP]
 > **Official Event Rubrics & Scoring Guidelines**  
-> Refer to the dedicated [`RUBRICS.md`](file:///o:/Festronix2k26_TechNova/RUBRICS.md) document for detailed 100-mark distribution tables, coordinator grading matrices, hint penalties, and tie-breaking hierarchies.
+> Refer to the dedicated [`RUBRICS.md`](file:///o:/Festnovex/RUBRICS.md) document for detailed 100-mark distribution tables, coordinator grading matrices, hint penalties, and tie-breaking hierarchies.
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────┐
-│                        FESTRONIX TECHNOVA PLATFORM                       │
+│                        FESTNOVEX FESTNOVEX PLATFORM                       │
 └─────────────────────────────────────────────────────────────────────────┘
         │                                  │                                  │
         ▼                                  ▼                                  ▼
@@ -68,14 +68,14 @@
 The system is preloaded with an official seed repository containing 200 competition challenges in `server/src/seedData.js`. This repository has been structured and exported into a multi-sheet Microsoft Excel workbook for faculty review, audit compliance, and coordinator reference.
 
 ### Excel Export Files
-- **Primary Excel Spreadsheet:** [`Festronix_TechNova_2026_Questions_Bank.xlsx`](file:///o:/Festronix2k26_TechNova/Festronix_TechNova_2026_Questions_Bank.xlsx)
-- **Convenience Copy:** [`Technova_Questions_Bank.xlsx`](file:///o:/Festronix2k26_TechNova/Technova_Questions_Bank.xlsx)
-- **Automated Generator Script:** [`export_to_excel.py`](file:///o:/Festronix2k26_TechNova/export_to_excel.py)
+- **Primary Excel Spreadsheet:** [`Festnovex_Festnovex_2026_Questions_Bank.xlsx`](file:///o:/Festnovex/Festnovex_Festnovex_2026_Questions_Bank.xlsx)
+- **Convenience Copy:** [`Festnovex_Questions_Bank.xlsx`](file:///o:/Festnovex/Festnovex_Questions_Bank.xlsx)
+- **Automated Generator Script:** [`export_to_excel.py`](file:///o:/Festnovex/export_to_excel.py)
 
 ### Question Bank Breakdown
 
 ```text
-Festronix_TechNova_2026_Questions_Bank.xlsx
+Festnovex_Festnovex_2026_Questions_Bank.xlsx
 ├── Sheet 1: Round 1 - MCQs (100)
 │   └── 10 Domains (DSA, Web & JS, OS, DBMS, Networks, OOP, Languages, Crypto, Cloud/AI, Bitwise Logic)
 ├── Sheet 2: Round 2 - Debugging (50)
@@ -99,7 +99,7 @@ Festronix_TechNova_2026_Questions_Bank.xlsx
 
 To uphold competitive fairness and prevent AI-assisted cheating (such as ChatGPT, Monica, Harpa AI, Sider, or Tampermonkey script injectors), the system features a dedicated **Browser Extension Integrity Enforcement Engine** on the login screen.
 
-### Detection Architecture ([useExtensionDetector.js](file:///o:/Festronix2k26_TechNova/client/src/hooks/useExtensionDetector.js))
+### Detection Architecture ([useExtensionDetector.js](file:///o:/Festnovex/client/src/hooks/useExtensionDetector.js))
 
 ```mermaid
 flowchart LR
@@ -131,7 +131,7 @@ flowchart LR
 6. **Developer & Inspection Tools:** React Developer Tools (`__REACT_DEVTOOLS_GLOBAL_HOOK__`), Web3 Wallets (`ethereum`, `solana`).
 7. **Generic Extension Protocol Probing:** Scans all injected `<script>`, `<link>`, `<iframe>`, `<style>` matching `chrome-extension://`, `moz-extension://`, `edge-extension://`, `extension://`.
 
-### User Experience & Enforcement ([LoginPage.jsx](file:///o:/Festronix2k26_TechNova/client/src/pages/LoginPage.jsx), [ExtensionSecurityGuard.jsx](file:///o:/Festronix2k26_TechNova/client/src/components/ExtensionSecurityGuard.jsx))
+### User Experience & Enforcement ([LoginPage.jsx](file:///o:/Festnovex/client/src/pages/LoginPage.jsx), [ExtensionSecurityGuard.jsx](file:///o:/Festnovex/client/src/components/ExtensionSecurityGuard.jsx))
 * **Locked Input Fields:** When an extension is detected, User ID and Password fields are marked `disabled={true}`, read-only with a `cursor-not-allowed` styling and a red padlock badge.
 * **Security Guidance Tabs:** Displays clear step-by-step instructions for **Google Chrome**, **Microsoft Edge**, **Brave**, and **Incognito Mode**.
 * **Instant Auto-Unlock:** Continuously re-scans every 2 seconds and upon clicking the **"Re-Scan"** button. The moment extensions are disabled, the portal unlocks immediately with a green `"🛡️ Browser Integrity Verified"` badge.
@@ -332,15 +332,15 @@ All backend API endpoints run on port `5000` (or `process.env.PORT`).
 ## 8. Project Directory Structure
 
 ```text
-Technova/
+Festnovex/
 ├── .env                              # Master root environment configuration
 ├── .gitignore                        # Git ignore patterns
 ├── README.md                         # Master repository documentation (This File)
 ├── RUBRICS.md                        # Official 100-Mark Event Evaluation & Scoring Rubrics
 ├── system                            # Master System Request & Requirements Specification
 ├── export_to_excel.py                # Question bank Excel generator script
-├── Festronix_TechNova_2026_Questions_Bank.xlsx # Official Excel Question Bank
-├── Technova_Questions_Bank.xlsx      # Convenience Question Bank Spreadsheet
+├── Festnovex_Festnovex_2026_Questions_Bank.xlsx # Official Excel Question Bank
+├── Festnovex_Questions_Bank.xlsx      # Convenience Question Bank Spreadsheet
 ├── client/                           # React Frontend Application
 │   ├── .env                          # Client environment file (VITE_API_BASE)
 │   ├── index.html                    # Single Page Application HTML entrypoint
@@ -401,8 +401,8 @@ Technova/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/TheOrionGD/Festronix2k26_TechNova.git
-cd Festronix2k26_TechNova
+git clone https://github.com/TheOrionGD/Festnovex.git
+cd Festnovex
 
 # 2. Install Server Dependencies
 cd server
@@ -459,4 +459,4 @@ npm run dev
 
 ---
 
-*Documentation updated based on codebase analysis and official competition question bank integration for Festronix Technova 2026.*
+*Documentation updated based on codebase analysis and official competition question bank integration for Festnovex Festnovex 2026.*
